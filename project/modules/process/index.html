@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manufacturing Process – Mangalam HDPE Pipes</title>
+  <link rel="stylesheet" href="../../shared/base.css" />
+  <link rel="stylesheet" href="../../shared/header.css" />
+  <link rel="stylesheet" href="process.css" />
+</head>
+<body>
+
+  <!-- Header injected by process.js -->
+
+  <section class="process-section">
+    <div class="process-inner">
+      <h2 class="center-text">Advanced HDPE Pipe Manufacturing Process</h2>
+      <p class="center-text sub">Our state-of-the-art extrusion technology ensures consistent quality, optimal material properties, and dimensional accuracy in every pipe we manufacture.</p>
+
+      <!-- Process Wrapper Card -->
+      <div class="process-card">
+        <!-- Tab Navigation -->
+        <div class="process-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="0" role="tab">Raw Material</button>
+        <button class="tab-btn" data-tab="1" role="tab">Extrusion</button>
+        <button class="tab-btn" data-tab="2" role="tab">Cooling</button>
+        <button class="tab-btn" data-tab="3" role="tab">Sizing</button>
+        <button class="tab-btn" data-tab="4" role="tab">Quality Control</button>
+        <button class="tab-btn" data-tab="5" role="tab">Marking</button>
+        <button class="tab-btn" data-tab="6" role="tab">Cutting</button>
+        <button class="tab-btn" data-tab="7" role="tab">Packaging</button>
+      </div>
+
+      <!-- Tab Content -->
+      <div class="process-content">
+        <div class="process-text">
+          <h3 id="processTitle">High-Grade Raw Material Selection</h3>
+          <p  id="processDesc">Vacuum sizing tanks ensure precise outer diameter while internal pressure maintains perfect roundness and wall thickness uniformity.</p>
+          <ul id="processList">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="12" fill="#E8EBFC"/><path d="M16 9L10.5 14.5L8 12" stroke="#2B3990" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>PE100 grade material</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="12" fill="#E8EBFC"/><path d="M16 9L10.5 14.5L8 12" stroke="#2B3990" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Optimal molecular weight distribution</span>
+            </li>
+          </ul>
+        </div>
+        <div class="process-img-wrap">
+          <button class="carousel-btn prev" id="procPrev">&#8249;</button>
+          <img id="processImg"
+               src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80"
+               alt="Manufacturing step" />
+          <button class="carousel-btn next" id="procNext">&#8250;</button>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="process.js"></script>
+</body>
+</html>

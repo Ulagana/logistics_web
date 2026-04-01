@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mangalam HDPE Pipes – Two For One Twister</title>
+
+  <link rel="stylesheet" href="shared/base.css" />
+  <link rel="stylesheet" href="shared/header.css" />
+
+  <link rel="stylesheet" href="modules/hero/hero.css" />
+  <link rel="stylesheet" href="modules/specs/specs.css" />
+  <link rel="stylesheet" href="modules/features/features.css" />
+  <link rel="stylesheet" href="modules/faq-contact/faq-contact.css" />
+  <link rel="stylesheet" href="modules/applications/applications.css" />
+  <link rel="stylesheet" href="modules/process/process.css" />
+  <link rel="stylesheet" href="modules/testimonials/testimonials.css" />
+  <link rel="stylesheet" href="modules/portfolio/portfolio.css" />
+  <link rel="stylesheet" href="modules/resources/resources.css" />
+  <link rel="stylesheet" href="modules/contact/contact.css" />
+  <link rel="stylesheet" href="modules/footer/footer.css" />
+
+  <style>
+    /* ── Page loading overlay ── */
+    #page-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 16px;
+      transition: opacity 0.4s ease;
+    }
+
+    #page-loader.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .loader-logo-m {
+      font-family: 'sans-serif', serif;
+      font-size: 2rem;
+      color: #b5121b;
+      font-weight: 900;
+    }
+
+    .loader-logo-sub {
+      font-size: 0.75rem;
+      color: #7a7a9a;
+      letter-spacing: 0.1em;
+    }
+
+    .loader-bar {
+      width: 160px;
+      height: 3px;
+      background: #e0e4ef;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .loader-fill {
+      height: 100%;
+      background: #2351d4;
+      border-radius: 99px;
+      animation: fill 1s ease forwards;
+    }
+
+    @keyframes fill {
+      from {
+        width: 0;
+      }
+
+      to {
+        width: 100%;
+      }
+    }
+
+    /* ── Module section wrapper ── */
+    .module-section {
+      width: 100%;
+    }
+
+    /* ── Back-to-top button ── */
+    #backToTop {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #1a2c5b;
+      color: #fff;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(35, 81, 212, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.3s;
+      cursor: pointer;
+      border: none;
+      z-index: 999;
+    }
+
+    #backToTop.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    #backToTop:hover {
+      transform: translateY(-3px);
+      background: #2351d4;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ── Loading overlay ── -->
+  <div id="page-loader">
+    <div>
+      <div class="loader-logo-m">Mangalam</div>
+      <div class="loader-logo-sub">HDPE | PIPES</div>
+    </div>
+    <div class="loader-bar">
+      <div class="loader-fill"></div>
+    </div>
+  </div>
+
+
+  <div class="module-section" id="module-header"></div>
+  <div class="module-section" id="module-hero"></div>
+  <div class="module-section" id="module-specs"></div>
+  <div class="module-section" id="module-features"></div>
+  <div class="module-section" id="module-faq-contact"></div>
+  <div class="module-section" id="module-applications"></div>
+  <div class="module-section" id="module-process"></div>
+  <div class="module-section" id="module-testimonials"></div>
+  <div class="module-section" id="module-portfolio"></div>
+  <div class="module-section" id="module-resources"></div>
+  <div class="module-section" id="module-contact"></div>
+  <div class="module-section" id="module-footer"></div>
+
+  <!-- ── Back-to-top ── -->
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- ── Main orchestrator ── -->
+  <script type="module" src="main.js"></script>
+</body>
+
+</html>

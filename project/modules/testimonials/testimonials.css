@@ -1,0 +1,72 @@
+/* modules/testimonials/testimonials.css */
+.testimonials-section {
+  position: relative; padding: 100px 0; background: #f8f9fb; overflow: hidden; border: none;
+}
+.testimonials-section::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: url('../Icons/Bg.png') center / cover no-repeat;
+  opacity: 0.2; z-index: 0; pointer-events: none;
+}
+.testimonials-inner {
+  position: relative; z-index: 1;
+  max-width: 1440px; margin: 0 auto; padding: 0 100px;
+}
+.testimonials-inner h2 {
+  font-family: 'Vert Grotesk Display', 'Urbanist', sans-serif;
+  font-weight: 700; font-size: 44px; color: #0D0D0D; margin-bottom: 8px;
+}
+
+.testi-carousel-wrap { margin-top: 56px; overflow: hidden; }
+.testi-cards { display: flex; gap: 32px; }
+
+.testi-card {
+  flex-shrink: 0; width: calc((100% - 74px) / 3);
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 40px 32px;
+  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+  display: flex; flex-direction: column;
+}
+.testi-card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  transform: translateY(-3px);
+}
+.quote-mark { margin-bottom: 24px; }
+.testi-title {
+  font-family: 'Urbanist', sans-serif;
+  font-size: 1.25rem; font-weight: 700; color: #0D0D0D;
+  margin-bottom: 16px; line-height: 1.4; letter-spacing: -0.2px;
+}
+.testi-text {
+  font-size: 0.95rem; color: #4b5563;
+  line-height: 1.65; margin-bottom: 40px;
+}
+
+.testi-author {
+  display: flex; align-items: center; gap: 16px;
+  margin-top: auto;
+}
+.author-avatar {
+  background: #e5e7eb;
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.author-name { font-weight: 700; color: #0D0D0D; font-size: 0.95rem; margin-bottom: 2px; }
+.author-role { font-size: 0.8rem; color: #6b7280; font-weight: 500; margin: 0; }
+
+@media (max-width: 960px) {
+  .testimonials-section { padding: 60px 0; }
+  .testimonials-inner { padding: 0 40px; max-width: 100%; }
+  .testimonials-inner h2 { font-size: 32px; }
+  .testi-card { width: calc((100% - 32px) / 2); padding: 28px 20px; }
+  .testi-carousel-wrap { margin-top: 36px; }
+}
+@media (max-width: 600px) {
+  .testimonials-section { padding: 40px 0; }
+  .testimonials-inner { padding: 0 20px; }
+  .testimonials-inner h2 { font-size: 26px; }
+  .testi-card { width: 85vw; padding: 28px 20px; }
+  .testi-title { font-size: 1.05rem; }
+}

@@ -1,0 +1,53 @@
+/* modules/resources/resources.css */
+.resources-section {
+  position: relative; padding: 100px 0; background: #f8f9fb; overflow: hidden; border: none;
+}
+.resources-section::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: url('../Icons/Bg.png') center / cover no-repeat;
+  opacity: 0.2; z-index: 0; pointer-events: none;
+}
+.resources-inner {
+  position: relative; z-index: 1;
+  max-width: 1440px; margin: 0 auto; padding: 0 100px;
+}
+.resources-inner h2 {
+  font-family: 'Urbanist', 'DM Sans', sans-serif !important;
+  font-weight: 700; font-size: 44px; color: #0D0D0D; margin-bottom: 8px;
+}
+.resources-inner .sub {
+  max-width: 640px; margin: 0 auto 56px; color: #4b5563; line-height: 1.6;
+}
+
+.resources-list {
+  max-width: 900px; margin: 0 auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px; overflow: hidden; background: #fff;
+}
+.resource-row {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  padding: 24px 32px;
+  border-bottom: 1px solid #f1f3f7;
+  gap: 16px; transition: background 0.2s;
+}
+.resource-row:last-child { border-bottom: none; }
+.resource-row:hover { background: #fafbff; }
+.resource-row span {
+  font-size: 1rem; color: #0D0D0D; font-weight: 500; font-family: 'DM Sans', sans-serif;
+}
+.download-link {
+  display: flex; align-items: center; gap: 8px;
+  color: #2B3990; font-weight: 600; font-size: 0.95rem;
+  white-space: nowrap; transition: opacity 0.2s; text-decoration: none;
+}
+.download-link:hover { opacity: 0.75; }
+
+@media (max-width: 960px) {
+  .resources-inner { padding: 0 60px; }
+}
+@media (max-width: 600px) {
+  .resources-section { padding: 60px 0; }
+  .resources-inner { padding: 0 20px; }
+  .resource-row { padding: 20px 20px; flex-direction: column; align-items: flex-start; gap: 12px; }
+}
